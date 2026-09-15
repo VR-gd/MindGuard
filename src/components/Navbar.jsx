@@ -26,7 +26,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <NavLink to="/" className="flex items-center gap-2 text-lg font-semibold text-teal-800">
           <span aria-hidden="true" className="text-2xl">🧠</span>
-          ClarityCare
+          MindGuard
         </NavLink>
 
         <button

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: eip
+    name: mindguard
     runtime: static
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist

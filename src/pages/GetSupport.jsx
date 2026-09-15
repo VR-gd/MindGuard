@@ -12,7 +12,7 @@ export default function GetSupport() {
       </p>
 
       <section className="mt-12">
-        <h2 className="text-xl font-semibold text-stone-900">ClarityCare Companion App</h2>
+        <h2 className="text-xl font-semibold text-stone-900">MindGuard Companion App</h2>
         <p className="mt-2 max-w-2xl text-stone-600">
           Daily routine reminders, symptom journaling, and quick access to caregiver tips &mdash;
           right from your phone.
