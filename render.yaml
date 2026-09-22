@@ -2,6 +2,7 @@ services:
   - type: web
     name: mindguard
     runtime: static
+    rootDir: website
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
     routes:
