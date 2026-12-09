@@ -3,6 +3,6 @@
   "private": true,
   "description": "Lets a host that builds from the repository root build the site in website/.",
   "scripts": {
-    "build": "npm --prefix website install && npm --prefix website run build && node -e \"require('fs').cpSync('website/dist', 'dist', { recursive: true })\""
+    "build": "npm --prefix website install && npm --prefix website run build && node -e \"const fs = require('fs'); fs.cpSync('website/dist', 'dist', { recursive: true }); for (const r of ['types-stages', 'symptoms', 'caregiver-tips', 'get-support', 'monitor']) { fs.mkdirSync('dist/' + r, { recursive: true }); fs.copyFileSync('dist/index.html', 'dist/' + r + '/index.html') }\""
   }
 }
