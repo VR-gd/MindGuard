@@ -1,0 +1,8 @@
+{
+  "name": "mindguard-deploy",
+  "private": true,
+  "description": "Lets a host that builds from the repository root build the site in website/.",
+  "scripts": {
+    "build": "npm --prefix website install && npm --prefix website run build && node -e \"require('fs').cpSync('website/dist', 'dist', { recursive: true })\""
+  }
+}
