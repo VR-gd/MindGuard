@@ -1,20 +1,21 @@
+import PageBanner from '../components/PageBanner.jsx'
 import Card from '../components/Card.jsx'
 import { dementiaTypes, stages } from '../data/dementiaTypes.js'
 
 export default function TypesStages() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-      <h1 className="text-3xl font-bold text-stone-900">Types & Stages of Dementia</h1>
-      <p className="mt-3 max-w-3xl text-stone-600">
+    <>
+      <PageBanner title="Types & Stages of Dementia">
         Dementia takes several forms, and each person&apos;s experience progresses at its own
         pace. The overview below is general and educational &mdash; a doctor can give guidance
         specific to an individual.
-      </p>
+      </PageBanner>
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <h2 className="mt-12 text-xl font-semibold text-stone-900">Common Forms of Dementia</h2>
       <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {dementiaTypes.map((type) => (
-          <Card key={type.name} icon={type.icon} title={type.name}>
+          <Card key={type.name} title={type.name}>
             {type.description}
           </Card>
         ))}
@@ -27,7 +28,7 @@ export default function TypesStages() {
       </p>
       <div className="mt-6 grid gap-6 sm:grid-cols-3">
         {stages.map((stage) => (
-          <Card key={stage.name} icon={stage.icon} title={stage.name}>
+          <Card key={stage.name} title={stage.name}>
             <p className="mb-3 font-medium text-stone-700">{stage.summary}</p>
             <ul className="list-disc space-y-1 pl-5 text-sm">
               {stage.details.map((detail) => (
@@ -37,6 +38,7 @@ export default function TypesStages() {
           </Card>
         ))}
       </div>
-    </div>
+      </div>
+    </>
   )
 }

@@ -6,6 +6,7 @@ import TypesStages from './pages/TypesStages.jsx'
 import Symptoms from './pages/Symptoms.jsx'
 import CaregiverTips from './pages/CaregiverTips.jsx'
 import GetSupport from './pages/GetSupport.jsx'
+import LiveMonitor from './pages/LiveMonitor.jsx'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
           <Route path="/symptoms" element={<Symptoms />} />
           <Route path="/caregiver-tips" element={<CaregiverTips />} />
           <Route path="/get-support" element={<GetSupport />} />
+          <Route path="/monitor" element={<LiveMonitor />} />
         </Routes>
       </main>
     </div>

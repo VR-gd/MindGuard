@@ -1,7 +1,6 @@
 export const symptomGroups = [
   {
     category: 'Cognitive',
-    icon: '🧠',
     items: [
       'Memory loss that disrupts daily life',
       'Difficulty planning or solving problems',
@@ -12,7 +11,6 @@ export const symptomGroups = [
   },
   {
     category: 'Behavioral & Emotional',
-    icon: '💭',
     items: [
       'Mood swings, anxiety, or depression',
       'Increased irritability or agitation',
@@ -23,7 +21,6 @@ export const symptomGroups = [
   },
   {
     category: 'Physical',
-    icon: '🚶',
     items: [
       'Difficulty with balance or coordination',
       'Changes in sleep patterns',

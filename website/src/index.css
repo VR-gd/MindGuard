@@ -1,9 +1,64 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+/* Look modelled on the UN SDG Goal 3 page: Goal 3 green, Oswald + Roboto, square edges. */
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+
+  /* "teal" is the accent name used across the components; it is Goal 3 green here. */
+  --color-teal-50: #eef7ed;
+  --color-teal-100: #dcefda;
+  --color-teal-200: #bfe0bb;
+  --color-teal-600: #4ca146;
+  --color-teal-700: #357a30; /* darker, so white button text stays readable */
+  --color-teal-800: #2a6126;
+  --color-teal-900: #1e461b;
+
+  --color-stone-50: #ffffff;
+  --color-stone-100: #f2f2f2;
+  --color-stone-200: #d8d8d8;
+  --color-stone-300: #c4c4c4;
+  --color-stone-400: #9f9f9f;
+  --color-stone-500: #757575;
+  --color-stone-600: #4d4d4d;
+  --color-stone-700: #404040;
+  --color-stone-800: #333333;
+  --color-stone-900: #333333;
+
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 3px;
 }
 
-body {
-  @apply bg-stone-50 text-stone-800 antialiased;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-800 antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  main h2 {
+    text-transform: uppercase;
+  }
+
+  main h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    margin-top: 0.5rem;
+    background: var(--color-teal-600);
+  }
+
+  main .text-center h2::after {
+    margin-inline: auto;
+  }
 }

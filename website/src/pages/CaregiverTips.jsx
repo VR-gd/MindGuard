@@ -1,19 +1,20 @@
+import PageBanner from '../components/PageBanner.jsx'
 import { Link } from 'react-router-dom'
 import Card from '../components/Card.jsx'
 import { tipGroups } from '../data/caregiverTips.js'
 
 export default function CaregiverTips() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-      <h1 className="text-3xl font-bold text-stone-900">Tips for Caregivers</h1>
-      <p className="mt-3 max-w-3xl text-stone-600">
+    <>
+      <PageBanner title="Tips for Caregivers">
         Caring for someone with dementia is demanding &mdash; emotionally and physically. These
         practical tips can help make daily caregiving a little easier, for both of you.
-      </p>
+      </PageBanner>
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
         {tipGroups.map((group) => (
-          <Card key={group.category} icon={group.icon} title={group.category}>
+          <Card key={group.category} title={group.category}>
             <ul className="list-disc space-y-1 pl-5 text-sm">
               {group.items.map((item) => (
                 <li key={item}>{item}</li>
@@ -35,6 +36,7 @@ export default function CaregiverTips() {
           Get Support
         </Link>
       </div>
-    </div>
+      </div>
+    </>
   )
 }

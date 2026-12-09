@@ -3,9 +3,6 @@
 export default function ProductCard() {
   return (
     <div className="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
-      <div className="flex h-40 items-center justify-center bg-teal-50 text-6xl" aria-hidden="true">
-        🏷️
-      </div>
       <div className="p-6">
         <div className="flex items-center justify-between">
           <h3 className="text-lg font-semibold text-stone-900">ZenTag</h3>

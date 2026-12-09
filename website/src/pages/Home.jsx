@@ -1,34 +1,32 @@
 import { Link } from 'react-router-dom'
 import Card from '../components/Card.jsx'
+import PageBanner from '../components/PageBanner.jsx'
 
 export default function Home() {
   return (
     <div>
-      <section className="bg-gradient-to-b from-teal-50 to-stone-50">
-        <div className="mx-auto max-w-6xl px-4 py-16 text-center sm:px-6 sm:py-24">
-          <h1 className="text-3xl font-bold text-stone-900 sm:text-5xl">
-            Understanding Dementia, Together
-          </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-stone-600">
-            Clear, plain-language information about dementia types, stages, and symptoms &mdash;
-            plus practical guidance for the caregivers supporting them.
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
+      <PageBanner
+        title="Understanding Dementia, Together"
+        actions={
+          <>
             <Link
               to="/types-stages"
-              className="rounded-lg bg-teal-700 px-6 py-3 text-sm font-semibold text-white hover:bg-teal-800"
+              className="rounded-lg border-2 border-white bg-white px-6 py-3 text-sm font-semibold text-teal-800 hover:bg-teal-50"
             >
               Learn the Basics
             </Link>
             <Link
               to="/caregiver-tips"
-              className="rounded-lg border border-teal-700 px-6 py-3 text-sm font-semibold text-teal-700 hover:bg-teal-50"
+              className="rounded-lg border-2 border-white px-6 py-3 text-sm font-semibold text-white hover:bg-teal-700"
             >
               Caregiver Tips
             </Link>
-          </div>
-        </div>
-      </section>
+          </>
+        }
+      >
+        Clear, plain-language information about dementia types, stages, and symptoms &mdash; plus
+        practical guidance for the caregivers supporting them.
+      </PageBanner>
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <h2 className="text-2xl font-bold text-stone-900">What is dementia?</h2>
@@ -41,17 +39,17 @@ export default function Home() {
 
         <div className="mt-10 grid gap-6 sm:grid-cols-3">
           <Link to="/types-stages">
-            <Card icon="🧩" title="Types & Stages">
+            <Card title="Types & Stages">
               Explore the major forms of dementia and how symptoms typically progress over time.
             </Card>
           </Link>
           <Link to="/symptoms">
-            <Card icon="🧠" title="Symptoms">
+            <Card title="Symptoms">
               Recognize cognitive, behavioral, and physical signs to watch for.
             </Card>
           </Link>
           <Link to="/caregiver-tips">
-            <Card icon="🤝" title="Caregiver Tips">
+            <Card title="Caregiver Tips">
               Practical, day-to-day guidance for supporting a loved one with dementia.
             </Card>
           </Link>

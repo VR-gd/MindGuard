@@ -1,19 +1,20 @@
+import PageBanner from '../components/PageBanner.jsx'
 import Card from '../components/Card.jsx'
 import { symptomGroups } from '../data/symptoms.js'
 
 export default function Symptoms() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-      <h1 className="text-3xl font-bold text-stone-900">Symptoms to Watch For</h1>
-      <p className="mt-3 max-w-3xl text-stone-600">
+    <>
+      <PageBanner title="Symptoms to Watch For">
         Symptoms vary by dementia type and stage, but they generally fall into a few categories.
         Noticing a pattern &mdash; rather than a single incident &mdash; is usually the more
         meaningful signal.
-      </p>
+      </PageBanner>
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <div className="mt-10 grid gap-6 sm:grid-cols-3">
         {symptomGroups.map((group) => (
-          <Card key={group.category} icon={group.icon} title={group.category}>
+          <Card key={group.category} title={group.category}>
             <ul className="list-disc space-y-1 pl-5 text-sm">
               {group.items.map((item) => (
                 <li key={item}>{item}</li>
@@ -32,6 +33,7 @@ export default function Symptoms() {
           causes and open up more support and planning options.
         </p>
       </div>
-    </div>
+      </div>
+    </>
   )
 }

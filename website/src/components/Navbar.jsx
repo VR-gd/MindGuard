@@ -7,14 +7,15 @@ const links = [
   { to: '/symptoms', label: 'Symptoms' },
   { to: '/caregiver-tips', label: 'Caregiver Tips' },
   { to: '/get-support', label: 'Get Support' },
+  { to: '/monitor', label: 'Live Monitor' },
 ]
 
 function linkClasses({ isActive }) {
   return [
-    'rounded-md px-3 py-2 text-sm font-medium transition-colors',
+    'block border-b-4 px-3 py-2 font-display text-sm font-bold uppercase transition-colors',
     isActive
-      ? 'bg-teal-100 text-teal-900'
-      : 'text-stone-600 hover:bg-stone-100 hover:text-stone-900',
+      ? 'border-teal-600 text-white'
+      : 'border-transparent text-stone-200 hover:border-teal-600 hover:text-white',
   ].join(' ')
 }
 
@@ -22,16 +23,15 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 bg-stone-800">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-        <NavLink to="/" className="flex items-center gap-2 text-lg font-semibold text-teal-800">
-          <span aria-hidden="true" className="text-2xl">🧠</span>
+        <NavLink to="/" className="flex items-center gap-2 font-display text-xl font-bold uppercase text-white">
           MindGuard
         </NavLink>
 
         <button
           type="button"
-          className="rounded-md p-2 text-stone-600 hover:bg-stone-100 sm:hidden"
+          className="rounded-md p-2 text-white hover:bg-stone-700 sm:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -53,7 +53,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="flex flex-col gap-1 border-t border-stone-200 px-4 py-3 sm:hidden">
+        <ul className="flex flex-col gap-1 border-t border-stone-700 px-4 py-3 sm:hidden">
           {links.map((link) => (
             <li key={link.to}>
               <NavLink

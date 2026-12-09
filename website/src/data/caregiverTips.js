@@ -1,7 +1,6 @@
 export const tipGroups = [
   {
     category: 'Communication',
-    icon: '🗣️',
     items: [
       'Speak slowly and use short, simple sentences',
       'Maintain eye contact and a calm, reassuring tone',
@@ -12,7 +11,6 @@ export const tipGroups = [
   },
   {
     category: 'Daily Routine & Safety',
-    icon: '🏠',
     items: [
       'Keep a consistent daily schedule to reduce confusion',
       'Remove trip hazards and label rooms or drawers clearly',
@@ -23,7 +21,6 @@ export const tipGroups = [
   },
   {
     category: 'Managing Difficult Moments',
-    icon: '🤝',
     items: [
       'Look for triggers behind agitation (pain, hunger, noise)',
       'Redirect attention rather than confronting directly',
@@ -34,7 +31,6 @@ export const tipGroups = [
   },
   {
     category: 'Caregiver Self-Care',
-    icon: '💚',
     items: [
       'Ask for help — caregiving is not meant to be done alone',
       'Take regular breaks, even short ones, to recharge',

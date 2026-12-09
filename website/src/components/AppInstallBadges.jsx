@@ -9,7 +9,6 @@ export default function AppInstallBadges() {
         aria-disabled="true"
         className="flex items-center gap-3 rounded-lg border border-stone-300 bg-stone-900 px-5 py-3 text-white transition-opacity hover:opacity-90"
       >
-        <span aria-hidden="true" className="text-2xl"></span>
         <span className="text-left leading-tight">
           <span className="block text-xs text-stone-300">Download on the</span>
           <span className="block text-base font-semibold">App Store</span>
@@ -22,7 +21,6 @@ export default function AppInstallBadges() {
         aria-disabled="true"
         className="flex items-center gap-3 rounded-lg border border-stone-300 bg-stone-900 px-5 py-3 text-white transition-opacity hover:opacity-90"
       >
-        <span aria-hidden="true" className="text-2xl">▶</span>
         <span className="text-left leading-tight">
           <span className="block text-xs text-stone-300">GET IT ON</span>
           <span className="block text-base font-semibold">Google Play</span>
