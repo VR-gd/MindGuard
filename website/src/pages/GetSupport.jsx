@@ -9,14 +9,14 @@ export default function GetSupport() {
     <>
       <PageBanner title="Get Support">
         Beyond information, we&apos;re building tools to make day-to-day caregiving easier. This
-        page previews what&apos;s coming &mdash; the links below are demo placeholders.
+        page previews what&apos;s coming. The links below are demo placeholders.
       </PageBanner>
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <section className="mt-12">
         <h2 className="text-xl font-semibold text-stone-900">MindGuard Companion App</h2>
         <p className="mt-2 max-w-2xl text-stone-600">
-          Daily routine reminders, symptom journaling, and quick access to caregiver tips &mdash;
+          Daily routine reminders, symptom journaling, and quick access to caregiver tips,
           right from your phone.
         </p>
         <div className="mt-6">
@@ -44,7 +44,7 @@ export default function GetSupport() {
           area through your local Area Agency on Aging or healthcare provider.
         </Card>
         <Card title="Support Groups">
-          Connecting with other caregivers &mdash; online or in person &mdash; can make a real
+          Connecting with other caregivers, online or in person, can make a real
           difference. Ask your doctor or a local hospital for referrals.
         </Card>
       </section>

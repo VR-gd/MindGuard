@@ -8,7 +8,7 @@ const STATUS_TEXT = {
   disconnected: 'Not connected',
   connecting: 'Connecting…',
   connected: 'Connected',
-  lost: 'Lost — trying to reconnect',
+  lost: 'Lost, trying to reconnect',
 }
 
 const button = 'rounded-lg px-5 py-2.5 text-sm font-semibold'
@@ -121,7 +121,7 @@ export default function LiveMonitor() {
         </Card>
 
         <Card title="Room temperature">
-          <p className="text-4xl font-bold text-stone-900">{room === null ? '—' : `${room.toFixed(1)} °C`}</p>
+          <p className="text-4xl font-bold text-stone-900">{room === null ? 'N/A' : `${room.toFixed(1)} °C`}</p>
           <p className="mt-1 text-sm">
             Estimated from the ZenTag chip
             {tag.temp !== null && ` (chip reads ${tag.temp.toFixed(1)} °C)`}.

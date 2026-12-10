@@ -24,14 +24,14 @@ export default function Home() {
           </>
         }
       >
-        Clear, plain-language information about dementia types, stages, and symptoms &mdash; plus
+        Clear, plain-language information about dementia types, stages, and symptoms, plus
         practical guidance for the caregivers supporting them.
       </PageBanner>
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <h2 className="text-2xl font-bold text-stone-900">What is dementia?</h2>
         <p className="mt-3 max-w-3xl text-stone-600">
-          Dementia is not a single disease &mdash; it&apos;s a general term for a decline in
+          Dementia is not a single disease. It&apos;s a general term for a decline in
           memory, thinking, and reasoning severe enough to interfere with daily life. It results
           from damage to brain cells, and different underlying causes lead to different forms of
           dementia, each with its own pattern of symptoms and progression.

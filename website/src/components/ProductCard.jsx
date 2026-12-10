@@ -1,4 +1,4 @@
-// Dummy storefront card. No real checkout — buttons are inert placeholders
+// Dummy storefront card. No real checkout. Buttons are inert placeholders
 // for a future purchase flow.
 export default function ProductCard() {
   return (
@@ -12,7 +12,7 @@ export default function ProductCard() {
         </div>
         <p className="mt-2 text-sm text-stone-600">
           A wearable safety tag that helps caregivers locate and check on a loved one living with
-          dementia &mdash; wander alerts, GPS check-ins, and quick caregiver contact, all from one
+          dementia: wander alerts, GPS check-ins, and quick caregiver contact, all from one
           lightweight tag.
         </p>
         <div className="mt-4 flex items-center justify-between">
@@ -36,7 +36,7 @@ export default function ProductCard() {
           </button>
         </div>
         <p className="mt-3 text-center text-xs text-stone-400">
-          Demo only &mdash; checkout is not yet connected.
+          Demo only: checkout is not yet connected.
         </p>
       </div>
     </div>

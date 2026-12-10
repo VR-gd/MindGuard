@@ -7,7 +7,7 @@ export default function Symptoms() {
     <>
       <PageBanner title="Symptoms to Watch For">
         Symptoms vary by dementia type and stage, but they generally fall into a few categories.
-        Noticing a pattern &mdash; rather than a single incident &mdash; is usually the more
+        Noticing a pattern, rather than a single incident, is usually the more
         meaningful signal.
       </PageBanner>
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -27,8 +27,8 @@ export default function Symptoms() {
       <div className="mt-12 rounded-xl border border-teal-200 bg-teal-50 p-6">
         <h2 className="text-lg font-semibold text-teal-900">When to see a doctor</h2>
         <p className="mt-2 text-sm text-teal-800">
-          If memory loss or confusion is affecting daily life, work, or relationships &mdash; or
-          if symptoms are getting worse over weeks or months &mdash; it&apos;s worth scheduling an
+          If memory loss or confusion is affecting daily life, work, or relationships, or
+          if symptoms are getting worse over weeks or months, it&apos;s worth scheduling an
           evaluation with a healthcare provider. Early assessment can help identify treatable
           causes and open up more support and planning options.
         </p>

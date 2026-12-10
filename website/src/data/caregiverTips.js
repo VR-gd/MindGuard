@@ -24,7 +24,7 @@ export const tipGroups = [
     items: [
       'Look for triggers behind agitation (pain, hunger, noise)',
       'Redirect attention rather than confronting directly',
-      'Stay calm — your tone can influence their mood',
+      'Stay calm, as your tone can influence their mood',
       'Offer reassurance and validate their feelings',
       'Give space and try again after a short break if needed',
     ],
@@ -32,7 +32,7 @@ export const tipGroups = [
   {
     category: 'Caregiver Self-Care',
     items: [
-      'Ask for help — caregiving is not meant to be done alone',
+      'Ask for help: caregiving is not meant to be done alone',
       'Take regular breaks, even short ones, to recharge',
       'Join a caregiver support group, online or in person',
       'Watch for signs of burnout: exhaustion, resentment, illness',

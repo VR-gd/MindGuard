@@ -7,7 +7,7 @@ export default function TypesStages() {
     <>
       <PageBanner title="Types & Stages of Dementia">
         Dementia takes several forms, and each person&apos;s experience progresses at its own
-        pace. The overview below is general and educational &mdash; a doctor can give guidance
+        pace. The overview below is general and educational. A doctor can give guidance
         specific to an individual.
       </PageBanner>
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

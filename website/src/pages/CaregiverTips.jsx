@@ -7,7 +7,7 @@ export default function CaregiverTips() {
   return (
     <>
       <PageBanner title="Tips for Caregivers">
-        Caring for someone with dementia is demanding &mdash; emotionally and physically. These
+        Caring for someone with dementia is demanding, both emotionally and physically. These
         practical tips can help make daily caregiving a little easier, for both of you.
       </PageBanner>
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

@@ -28,7 +28,7 @@ export default function AppInstallBadges() {
       </a>
 
       <span className="rounded-full bg-stone-100 px-3 py-1 text-xs font-medium text-stone-500">
-        Coming soon &mdash; preview links
+        Coming soon. Preview links only.
       </span>
     </div>
   )
